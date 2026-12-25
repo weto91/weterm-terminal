@@ -95,6 +95,8 @@ Locales, remotos y SOCKS, sobre un dibujo de por dónde va cada cosa. Pueden arr
 - Las contraseñas se cifran en tu equipo (Argon2id y XChaCha20-Poly1305). Si olvidas la maestra, nadie puede recuperarlas.
 - En el archivo de sesiones nunca hay contraseñas: puedes copiarlo donde quieras.
 
+Con detalle: [política de privacidad](PRIVACY.es.md).
+
 ## Quizá también necesites
 
 | Para | En | Qué |

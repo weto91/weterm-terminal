@@ -95,6 +95,8 @@ Not sure where something is? `Ctrl+Shift+P` finds any function by its name.
 - Passwords are encrypted on your computer (Argon2id and XChaCha20-Poly1305). If you forget the master password, nobody can recover them.
 - Passwords are never written in the sessions file, so you can copy it anywhere.
 
+In detail: [privacy policy](PRIVACY.md).
+
 ## You may also need
 
 | For | On | What |
