@@ -49,7 +49,7 @@ SSH, Telnet, puerto serie, FTP, VNC, RDP y consolas de tu equipo, y [NoMachine](
 
 ### Tus archivos, al lado del terminal
 
-Al conectar, los archivos del servidor salen solos, por la misma conexión. Se arrastran en los dos sentidos, se les cambian los permisos y el dueño, o se editan en el editor propio, que conoce el lenguaje, completa el código y avisa si otra persona ha cambiado el archivo.
+Al conectar, los archivos del servidor salen solos, por la misma conexión. Se arrastran en los dos sentidos, se les cambian los permisos y el dueño, o se editan en el editor propio, que conoce el lenguaje, completa el código y avisa si otra persona ha cambiado el archivo. La lista es una tabla: se ordena, se eligen sus columnas y cada una mide lo que quieras.
 
 ### Pega tus apuntes y ejecútalos uno a uno
 
@@ -76,6 +76,7 @@ Locales, remotos y SOCKS, sobre un dibujo de por dónde va cada cosa. Pueden arr
 - **Herramientas de red:** buscar equipos, escanear puertos, capturar paquetes y encender un servidor HTTP, FTP, TFTP, SSH, NFS, VNC, DNS, Syslog, NTP o iperf3.
 - **Scripts** que preguntan antes de ejecutarse, **macros**, comandos rápidos, paneles divididos, escribir en muchos terminales a la vez y un panel de **Git** para el proyecto en el que estés.
 - **SSH como debe ser:** claves, agente, segundo factor, servidores de salto, proxies SOCKS y HTTP, X11 y reconexión sola.
+- **Pestañas en grupos,** con nombre y color, que se pliegan con un clic.
 - **A tu manera:** nueve temas y uno con tus colores, una barra de iconos con lo que elijas y todos los atajos se pueden cambiar. En español e inglés.
 - **Todo se explica:** deja el ratón encima de cualquier cosa y dice qué es y qué hace.
 

@@ -49,7 +49,7 @@ Coming from another program? weterm imports your sessions from **MobaXterm, PuTT
 
 ### Your files, next to the terminal
 
-When you connect, the server's files show up on their own, over the same connection. Drag them both ways, change permissions and owners, or edit them in the built-in editor, which knows the language, completes code and warns you if somebody else changed the file.
+When you connect, the server's files show up on their own, over the same connection. Drag them both ways, change permissions and owners, or edit them in the built-in editor, which knows the language, completes code and warns you if somebody else changed the file. The list is a table: sort it, choose its columns and make them as wide as you want.
 
 ### Paste your notes, run them one by one
 
@@ -76,6 +76,7 @@ Local, remote and SOCKS, set up on a drawing of where things go. They can start 
 - **Network tools:** find computers, scan ports, capture packets, and start an HTTP, FTP, TFTP, SSH, NFS, VNC, DNS, Syslog, NTP or iperf3 server.
 - **Scripts** that ask before running, **macros**, quick commands, split panes, typing in many terminals at once, and a **Git** panel for the project you are in.
 - **SSH as it should be:** keys, agent, second factor, jump servers, SOCKS and HTTP proxies, X11 and reconnecting on its own.
+- **Tabs in groups,** with a name and a color, that collapse with a click.
 - **Your way:** nine themes and one with your own colors, an icon bar with what you choose, and every shortcut can be changed. In English and Spanish.
 - **Everything explains itself:** hover over anything and it tells you what it is and what it does.
 

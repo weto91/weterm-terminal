@@ -2,6 +2,36 @@
 
 Lo que ha cambiado en cada versión de weterm. Read it in [English](CHANGELOG.md).
 
+## 1.0.1
+
+### Pestañas
+
+- Las pestañas se juntan en grupos con nombre y color, que se pliegan con un clic y se mueven enteros. Se eligen varias con Ctrl, o se arrastran hasta el grupo.
+- Cada pestaña suelta puede tener su propio color. Con «Recuperar pestañas al abrir», en Ajustes, los grupos y los colores vuelven con ellas.
+
+### Colores e iconos
+
+- Los scripts, las macros y los comandos rápidos pueden llevar un color. Y puede ser cualquiera, también en las sesiones y en los túneles.
+- Los comandos de procesador, memoria, disco y red llevan un icono que dice lo que hace cada uno.
+
+### Archivos
+
+- Las listas de archivos son una tabla: con los permisos como en ls -l, y el usuario y el grupo. También se puede ver cuándo cambió cada uno.
+- Se ordena por cualquier columna y se eligen con el botón derecho. Cada una mide lo que quieras, también el nombre: si no caben todas, hay una barra debajo.
+
+### Más seguro al cambiar o borrar
+
+- Al cambiar de nombre una sesión, las que pasan por ella siguen conectando.
+- Antes de borrar una sesión, un script o una macro que se use en otro sitio, weterm dice en cuál. Quien pasara por esa sesión se queda con su dirección.
+- Seguridad: un archivo de sesiones preparado con mala intención podía ejecutar una orden en tu equipo. Ahora lo importado llega siempre sin esas órdenes y con los túneles apagados.
+- Lo que cambias en una sesión se ve en sus pestañas, también en otra ventana. Una dirección o una contraseña nuevas se usan al volver a conectar y al recuperar las pestañas.
+
+### Más claro
+
+- Los archivos del servidor y los de este equipo van sobre el fondo del terminal, y ya no se confunden con los menús.
+- Las ventanas, los menús y los avisos aparecen con un fundido muy corto. Con el teclado, al momento.
+- weterm se abre como lo dejaste: la ventana en su sitio y con su tamaño, y el panel izquierdo igual, también cerrado. Las ventanas de una sesión y del editor recuerdan su tamaño.
+
 ## 1.0.0 · La primera para todos
 
 ### Nuevo

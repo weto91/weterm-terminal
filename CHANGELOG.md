@@ -2,6 +2,36 @@
 
 All notable changes to weterm. Leer en [español](CHANGELOG.es.md).
 
+## 1.0.1
+
+### Tabs
+
+- Tabs go in groups with a name and a color, which collapse with a click and move as one. Pick several with Ctrl, or drag them to the group.
+- Each tab outside a group can have its own color. With “Restore tabs on open”, in Settings, groups and colors come back with them.
+
+### Colors and icons
+
+- Scripts, macros and quick commands can have a color. And it can be any color, in sessions and tunnels too.
+- The commands for processor, memory, disk and network have an icon that tells what each one does.
+
+### Files
+
+- File lists are now a table: with the permissions as in ls -l, and the user and the group. You can also see when each one changed.
+- Sort by any column, and right-click to choose which ones to see. Each one is as wide as you want, the name too: if they don't all fit, there is a scroll bar below.
+
+### Safer to change or delete
+
+- When you rename a session, the ones that go through it still connect.
+- Before deleting a session, a script or a macro used elsewhere, weterm tells you where. Whatever went through that session keeps its address.
+- Security: a session file made with bad intent could run a command on your computer. Now whatever you import always arrives without those commands and with its tunnels turned off.
+- What you change in a session shows in its tabs, in other windows too. A new address or password is used when reconnecting and when tabs are restored.
+
+### Clearer
+
+- The server's files and this computer's are on the terminal's background, so they no longer blend in with the menus.
+- Windows, menus and notices appear with a very short fade. With the keyboard, right away.
+- weterm opens the way you left it: the window in its place and with its size, and the left panel as it was, closed too. Session and editor windows remember their size.
+
 ## 1.0.0 · The first one for everybody
 
 ### New
