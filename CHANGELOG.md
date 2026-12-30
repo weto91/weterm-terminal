@@ -2,6 +2,12 @@
 
 All notable changes to weterm. Leer en [español](CHANGELOG.es.md).
 
+## 1.0.3
+
+### Clearer
+
+- New icon: the paper W from WetNotes, with the console's cursor next to it.
+
 ## 1.0.2
 
 ### Clearer

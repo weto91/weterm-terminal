@@ -2,6 +2,12 @@
 
 Lo que ha cambiado en cada versión de weterm. Read it in [English](CHANGELOG.md).
 
+## 1.0.3
+
+### Más claro
+
+- Icono nuevo: la W de papel de WetNotes, con el cursor de la consola al lado.
+
 ## 1.0.2
 
 ### Más claro
