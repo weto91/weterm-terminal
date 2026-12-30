@@ -2,6 +2,13 @@
 
 All notable changes to weterm. Leer en [español](CHANGELOG.es.md).
 
+## 1.0.2
+
+### Clearer
+
+- Buttons change color right away when you move the mouse over them. The fade is only for what opens: windows, menus and notices.
+- Themes, drop-down lists, switches and colors also light up under the mouse.
+
 ## 1.0.1
 
 ### Tabs

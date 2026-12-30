@@ -2,6 +2,13 @@
 
 Lo que ha cambiado en cada versión de weterm. Read it in [English](CHANGELOG.md).
 
+## 1.0.2
+
+### Más claro
+
+- Al pasar el ratón por los botones, el color cambia al momento. El fundido queda solo para lo que se abre: ventanas, menús y avisos.
+- También se iluminan al pasar por encima los temas, los desplegables, los interruptores y los colores.
+
 ## 1.0.1
 
 ### Pestañas
