@@ -77,6 +77,7 @@ Locales, remotos y SOCKS, sobre un dibujo de por dónde va cada cosa. Pueden arr
 - **Scripts** que preguntan antes de ejecutarse, **macros**, comandos rápidos, paneles divididos, escribir en muchos terminales a la vez y un panel de **Git** para el proyecto en el que estés.
 - **SSH como debe ser:** claves, agente, segundo factor, servidores de salto, proxies SOCKS y HTTP, X11 y reconexión sola.
 - **Pestañas en grupos,** con nombre y color, que se pliegan con un clic.
+- **Con WetNotes,** en Windows: tus sesiones y sus archivos, dentro de WetNotes, con weterm conectando por detrás. Las contraseñas no salen de weterm. Apagado hasta que lo enciendas y lo aceptes.
 - **A tu manera:** nueve temas y uno con tus colores, una barra de iconos con lo que elijas y todos los atajos se pueden cambiar. En español e inglés.
 - **Todo se explica:** deja el ratón encima de cualquier cosa y dice qué es y qué hace.
 

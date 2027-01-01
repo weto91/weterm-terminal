@@ -2,6 +2,24 @@
 
 All notable changes to weterm. Leer en [español](CHANGELOG.es.md).
 
+## 1.2.0
+
+### With WetNotes, on Windows
+
+- Your sessions, with their folders and colors, show up in WetNotes, and from there you can browse and edit the files on their servers. weterm connects behind the scenes, without opening tabs.
+- Passwords never leave weterm. If something has to be asked, weterm asks it and says what it is for.
+- It is off by default: turn it on in Settings, under Connections. The first time, you have to accept it and compare a code. There you can see what it is connected to, and take the permission back at once.
+
+### Files on the servers
+
+- When a file is replaced over FTP, the old one is not deleted until the new one is in place.
+- Replaced files also keep their owner, if the server allows it, and while they are being copied nobody can read them who couldn't read the old one.
+- On some FTP servers, links didn't show up, nor did files starting with a dot even when asked for. Now they do.
+
+### Clearer
+
+- weterm only opens once: if it was already open, opening it again brings it to the front.
+
 ## 1.0.3
 
 ### Clearer

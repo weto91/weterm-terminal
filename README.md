@@ -77,6 +77,7 @@ Local, remote and SOCKS, set up on a drawing of where things go. They can start 
 - **Scripts** that ask before running, **macros**, quick commands, split panes, typing in many terminals at once, and a **Git** panel for the project you are in.
 - **SSH as it should be:** keys, agent, second factor, jump servers, SOCKS and HTTP proxies, X11 and reconnecting on its own.
 - **Tabs in groups,** with a name and a color, that collapse with a click.
+- **With WetNotes,** on Windows: your sessions and their files, right inside WetNotes, with weterm connecting behind the scenes. Passwords never leave weterm. Off until you turn it on and accept it.
 - **Your way:** nine themes and one with your own colors, an icon bar with what you choose, and every shortcut can be changed. In English and Spanish.
 - **Everything explains itself:** hover over anything and it tells you what it is and what it does.
 

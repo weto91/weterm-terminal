@@ -2,6 +2,24 @@
 
 Lo que ha cambiado en cada versión de weterm. Read it in [English](CHANGELOG.md).
 
+## 1.2.0
+
+### Con WetNotes, en Windows
+
+- Tus sesiones, con sus carpetas y colores, se ven en WetNotes, y desde allí puedes recorrer y editar los archivos de sus servidores. weterm conecta por detrás, sin abrir pestañas.
+- Las contraseñas no salen de weterm. Si hay algo que preguntar, lo pregunta weterm y dice para qué es.
+- Está apagado de fábrica: se enciende en Ajustes, en Conexiones. La primera vez hay que aceptarlo y comparar un código. Allí se ve a qué está conectado, y se le puede quitar el permiso al momento.
+
+### Archivos de los servidores
+
+- Al sustituir un archivo por FTP, el que había no se borra hasta que el nuevo está en su sitio.
+- Los archivos sustituidos conservan también su dueño, si el servidor deja, y mientras se copian no los puede leer quien no podía leer el anterior.
+- En algunos servidores FTP no salían los enlaces, ni los archivos que empiezan por un punto aunque se pidiera verlos. Ahora sí.
+
+### Más claro
+
+- weterm se abre una sola vez: si ya estaba abierto, abrirlo de nuevo lo pone delante.
+
 ## 1.0.3
 
 ### Más claro
